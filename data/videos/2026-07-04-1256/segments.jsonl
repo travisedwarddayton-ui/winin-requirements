@@ -1,0 +1,158 @@
+{"start": 757.78, "end": 758.18, "text": "Hey, Carlos.", "lang": "en"}
+{"start": 762.45, "end": 765.57, "text": "Were you able to do something yesterday?", "lang": "en"}
+{"start": 766.87, "end": 768.93, "text": "Yes, sir, and throughout today as well.", "lang": "en"}
+{"start": 769.07, "end": 775.17, "text": "So I've had two successful test runs end-to-end making deposits for your sportsbook.", "lang": "en"}
+{"start": 775.73, "end": 777.33, "text": "So we're good.", "lang": "en"}
+{"start": 777.65, "end": 780.43, "text": "Right now, it's actually doing one.", "lang": "en"}
+{"start": 780.73, "end": 783.75, "text": "So it's not so sexy to look at, but I could show you.", "lang": "en"}
+{"start": 784.21, "end": 786.69, "text": "How do we \u2013 because I've got somebody manually doing it.", "lang": "en"}
+{"start": 786.89, "end": 790.47, "text": "Are you doing \u2013 are we doubling that up?", "lang": "en"}
+{"start": 790.85, "end": 790.99, "text": "No.", "lang": "en"}
+{"start": 791.23, "end": 794.03, "text": "So I took that into consideration.", "lang": "en"}
+{"start": 795.87, "end": 802.63, "text": "What I do in the database is I build a ledger, and we go out.", "lang": "en"}
+{"start": 802.71, "end": 804.49, "text": "We look at the platform and what's been deposited.", "lang": "en"}
+{"start": 805.03, "end": 807.95, "text": "We bring it back, and we build a local ledger in the database.", "lang": "en"}
+{"start": 808.55, "end": 815.11, "text": "And so when the AI looks at your email, it says, hey, did this person make a deposit today for this amount?", "lang": "en"}
+{"start": 816.81, "end": 819.85, "text": "If yes, it won't do it.", "lang": "en"}
+{"start": 819.85, "end": 819.89, "text": "If no, it won't do it.", "lang": "en"}
+{"start": 820.27, "end": 820.85, "text": "If no, it won't do it.", "lang": "en"}
+{"start": 820.85, "end": 821.01, "text": "If no, it won't do it.", "lang": "en"}
+{"start": 821.01, "end": 821.05, "text": "If no, it won't do it.", "lang": "en"}
+{"start": 821.05, "end": 821.21, "text": "If no, it won't do it.", "lang": "en"}
+{"start": 821.21, "end": 821.23, "text": "If no, it won't do it.", "lang": "en"}
+{"start": 821.23, "end": 825.49, "text": "If there has been a deposit for that amount by this person today, then it won't do it.", "lang": "en"}
+{"start": 825.99, "end": 834.19, "text": "That does leave a small margin that I'm testing for right now, and that is what if the person posts twice the same value in one day?", "lang": "en"}
+{"start": 835.33, "end": 840.27, "text": "And in this situation, what will happen is it won't post.", "lang": "en"}
+{"start": 841.23, "end": 847.31, "text": "So right now, I'm actively doing a test to see how we can overcome that.", "lang": "en"}
+{"start": 847.31, "end": 851.21, "text": "So what it's doing, what the logic flow is, is that it's going to \u2013", "lang": "en"}
+{"start": 851.21, "end": 863.63, "text": "it's going to go look at the gaming platform, it's going to look at the history, and if it's successful, it's going to look at the time difference and say, did the person make a double post like within the same second, right?", "lang": "en"}
+{"start": 863.67, "end": 865.27, "text": "So it's going to check for doubles.", "lang": "en"}
+{"start": 866.05, "end": 874.45, "text": "And if it's obviously like \u2013 if it's more than a couple of hours apart, then it's going to reason and say, okay, this is probably him making a double post in one day.", "lang": "en"}
+{"start": 874.81, "end": 878.07, "text": "We know that it's probably okay because of the time difference.", "lang": "en"}
+{"start": 878.07, "end": 881.07, "text": "It's not \u2013 but if we're looking at it, again, like once.", "lang": "en"}
+{"start": 881.21, "end": 883.65, "text": "One after the next, it's going to be flagged as a duplicate.", "lang": "en"}
+{"start": 884.37, "end": 886.29, "text": "So that's the explanation.", "lang": "en"}
+{"start": 886.81, "end": 888.15, "text": "It's not going to do that.", "lang": "en"}
+{"start": 888.39, "end": 889.93, "text": "And it's passed tests so far.", "lang": "en"}
+{"start": 891.11, "end": 892.07, "text": "It's flagged to me.", "lang": "en"}
+{"start": 892.23, "end": 893.15, "text": "So I'll do a test.", "lang": "en"}
+{"start": 893.21, "end": 894.39, "text": "I'll look at a transaction.", "lang": "en"}
+{"start": 894.55, "end": 895.07, "text": "It'll go out.", "lang": "en"}
+{"start": 895.11, "end": 898.43, "text": "It'll look, and I'll say, ah, this has already been posted, rolling it back.", "lang": "en"}
+{"start": 898.85, "end": 899.95, "text": "So that part's working.", "lang": "en"}
+{"start": 900.37, "end": 901.79, "text": "Do you have who you've done?", "lang": "en"}
+{"start": 901.79, "end": 910.69, "text": "Like do you have a ledger of who the bot has done successfully to make sure that \u2013 because my team doesn't know you're working on this.", "lang": "en"}
+{"start": 910.83, "end": 911.17, "text": "Right.", "lang": "en"}
+{"start": 911.17, "end": 911.19, "text": "Right.", "lang": "en"}
+{"start": 911.37, "end": 912.93, "text": "But there's a team of five.", "lang": "en"}
+{"start": 913.07, "end": 917.23, "text": "So depending on who's working, there might be like what the hell's going on here.", "lang": "en"}
+{"start": 917.31, "end": 920.01, "text": "And I have \u2013 nobody's raised a flag other than my supervisor.", "lang": "en"}
+{"start": 920.95, "end": 921.21, "text": "Okay.", "lang": "en"}
+{"start": 921.21, "end": 929.03, "text": "Right now, I'm recording the user in the session on when that post was made.", "lang": "en"}
+{"start": 929.83, "end": 934.97, "text": "I'm anticipating \u2013 just like any ledger work, there's going to be traceability.", "lang": "en"}
+{"start": 935.51, "end": 941.17, "text": "So, yes, we absolutely know who and what and when and why.", "lang": "en"}
+{"start": 941.17, "end": 943.55, "text": "That ledger was posted there.", "lang": "en"}
+{"start": 943.69, "end": 946.49, "text": "So we can easily audit every transaction.", "lang": "en"}
+{"start": 946.79, "end": 951.51, "text": "Even though it's using your credentials, it's saving the session and time.", "lang": "en"}
+{"start": 952.23, "end": 961.33, "text": "So it's \u2013 I can prove by the entry in the ledger that it was the system doing it, not Carlos or Travis or whoever.", "lang": "en"}
+{"start": 961.71, "end": 962.91, "text": "It's not even by username.", "lang": "en"}
+{"start": 963.07, "end": 967.95, "text": "It's by what system did it specifically, which is \u2013 proves non-repudiation.", "lang": "en"}
+{"start": 968.09, "end": 969.55, "text": "There's no way to change that.", "lang": "en"}
+{"start": 970.29, "end": 970.69, "text": "Right.", "lang": "en"}
+{"start": 970.69, "end": 970.79, "text": "Right.", "lang": "en"}
+{"start": 970.79, "end": 972.93, "text": "Am I going to mess it up if I log in right now?", "lang": "en"}
+{"start": 974.23, "end": 974.67, "text": "No.", "lang": "en"}
+{"start": 975.93, "end": 976.37, "text": "Okay.", "lang": "en"}
+{"start": 979.38, "end": 979.82, "text": "Okay.", "lang": "en"}
+{"start": 979.82, "end": 987.54, "text": "So, yes, I see you in Javier because it opened to Javier for me.", "lang": "en"}
+{"start": 988.58, "end": 988.72, "text": "Okay.", "lang": "en"}
+{"start": 989.16, "end": 991.38, "text": "And do me a favor and look at it.", "lang": "en"}
+{"start": 993.46, "end": 994.02, "text": "$5.", "lang": "en"}
+{"start": 995.02, "end": 995.58, "text": "Yeah.", "lang": "en"}
+{"start": 995.74, "end": 996.78, "text": "Is it coherent?", "lang": "en"}
+{"start": 997.74, "end": 999.08, "text": "Is it true?", "lang": "en"}
+{"start": 1001.67, "end": 1003.65, "text": "Is it true in what sense?", "lang": "en"}
+{"start": 1003.65, "end": 1005.13, "text": "Is it sound?", "lang": "en"}
+{"start": 1005.37, "end": 1009.09, "text": "Is $5 not a hallucination?", "lang": "en"}
+{"start": 1009.27, "end": 1012.43, "text": "So is it true that Javier posted $5?", "lang": "en"}
+{"start": 1012.91, "end": 1014.61, "text": "I have to log into accounting.", "lang": "en"}
+{"start": 1014.79, "end": 1014.99, "text": "Hold on.", "lang": "en"}
+{"start": 1016.07, "end": 1017.37, "text": "Let me get to accounting.", "lang": "en"}
+{"start": 1058.16, "end": 1060.92, "text": "It's accounting.1181!", "lang": "en"}
+{"start": 1061.16, "end": 1062.36, "text": "Exclamation, exclamation, exclamation, right?", "lang": "en"}
+{"start": 1062.84, "end": 1063.36, "text": "It should be.", "lang": "en"}
+{"start": 1064.66, "end": 1064.92, "text": "Yeah.", "lang": "en"}
+{"start": 1065.64, "end": 1066.0, "text": "Okay.", "lang": "en"}
+{"start": 1066.0, "end": 1066.1, "text": "Okay.", "lang": "en"}
+{"start": 1067.84, "end": 1073.2, "text": "So this is Carlos Santiago.", "lang": "en"}
+{"start": 1073.52, "end": 1075.52, "text": "Carlos Santiago.", "lang": "en"}
+{"start": 1075.52, "end": 1084.57, "text": "That one happened \u2013 Carlos Santiago, I have \u2013 happened at 8.42 in the morning.", "lang": "en"}
+{"start": 1085.29, "end": 1087.05, "text": "I don't see any other one.", "lang": "en"}
+{"start": 1087.13, "end": 1088.55, "text": "It just opened up to that one.", "lang": "en"}
+{"start": 1088.99, "end": 1090.11, "text": "And it was for $10.", "lang": "en"}
+{"start": 1090.63, "end": 1094.97, "text": "But he might have wagered $10 or $5 of it already.", "lang": "en"}
+{"start": 1095.61, "end": 1097.53, "text": "Because I'm only looking at \u2013 let me see something here.", "lang": "en"}
+{"start": 1097.57, "end": 1098.59, "text": "Transaction search.", "lang": "en"}
+{"start": 1101.71, "end": 1104.37, "text": "So, yes, he put a wager for $5.", "lang": "en"}
+{"start": 1104.37, "end": 1104.63, "text": "$5.", "lang": "en"}
+{"start": 1104.87, "end": 1105.39, "text": "$5.", "lang": "en"}
+{"start": 1105.39, "end": 1105.41, "text": "$5.", "lang": "en"}
+{"start": 1105.41, "end": 1105.43, "text": "$5.", "lang": "en"}
+{"start": 1105.43, "end": 1105.45, "text": "$5.", "lang": "en"}
+{"start": 1105.45, "end": 1105.47, "text": "$5.", "lang": "en"}
+{"start": 1105.47, "end": 1105.49, "text": "$5.", "lang": "en"}
+{"start": 1105.49, "end": 1105.55, "text": "$5.", "lang": "en"}
+{"start": 1105.55, "end": 1105.57, "text": "$5.", "lang": "en"}
+{"start": 1105.57, "end": 1105.69, "text": "$5.", "lang": "en"}
+{"start": 1105.69, "end": 1105.73, "text": "$5.", "lang": "en"}
+{"start": 1105.73, "end": 1105.79, "text": "$5.", "lang": "en"}
+{"start": 1105.79, "end": 1105.81, "text": "$5.", "lang": "en"}
+{"start": 1105.81, "end": 1105.91, "text": "$5.", "lang": "en"}
+{"start": 1106.15, "end": 1107.09, "text": "$5.", "lang": "en"}
+{"start": 1107.09, "end": 1107.19, "text": "$5.", "lang": "en"}
+{"start": 1107.19, "end": 1107.37, "text": "$5.", "lang": "en"}
+{"start": 1107.37, "end": 1107.41, "text": "$5.", "lang": "en"}
+{"start": 1107.41, "end": 1107.69, "text": "$5.", "lang": "en"}
+{"start": 1107.69, "end": 1107.89, "text": "$5.", "lang": "en"}
+{"start": 1107.89, "end": 1107.95, "text": "$5.", "lang": "en"}
+{"start": 1107.95, "end": 1107.97, "text": "$5.", "lang": "en"}
+{"start": 1107.97, "end": 1108.03, "text": "$5.", "lang": "en"}
+{"start": 1108.03, "end": 1108.29, "text": "$5.", "lang": "en"}
+{"start": 1108.29, "end": 1108.65, "text": "$5.", "lang": "en"}
+{"start": 1108.65, "end": 1108.69, "text": "$5.", "lang": "en"}
+{"start": 1108.69, "end": 1108.73, "text": "$5.", "lang": "en"}
+{"start": 1108.73, "end": 1108.93, "text": "$5.", "lang": "en"}
+{"start": 1108.93, "end": 1109.95, "text": "But Suso did it.", "lang": "en"}
+{"start": 1110.45, "end": 1113.03, "text": "Because in the description, he puts Suso.", "lang": "en"}
+{"start": 1113.69, "end": 1114.13, "text": "Good.", "lang": "en"}
+{"start": 1114.25, "end": 1115.95, "text": "Well, very good, because that matches what I had.", "lang": "en"}
+{"start": 1116.25, "end": 1120.59, "text": "It says, still $5, the deposit did not land.", "lang": "en"}
+{"start": 1121.39, "end": 1125.39, "text": "So it was in the middle of doing it.", "lang": "en"}
+{"start": 1125.73, "end": 1130.83, "text": "It realized that it was already been done, and it rolled it back.", "lang": "en"}
+{"start": 1131.05, "end": 1133.17, "text": "So that's exactly what the system is supposed to do.", "lang": "en"}
+{"start": 1133.89, "end": 1134.45, "text": "Okay, great.", "lang": "en"}
+{"start": 1134.57, "end": 1134.77, "text": "Yeah.", "lang": "en"}
+{"start": 1135.01, "end": 1135.45, "text": "So that's \u2013", "lang": "en"}
+{"start": 1135.45, "end": 1139.55, "text": "going to happen obviously my guys are you know the guy that's just dedicated to this", "lang": "en"}
+{"start": 1139.55, "end": 1146.45, "text": "yeah what's going to happen is he's probably going to be faster than the bot", "lang": "en"}
+{"start": 1146.45, "end": 1153.99, "text": "that don't carlos right now that that's that's that gives me a high degree of optimism i", "lang": "en"}
+{"start": 1153.99, "end": 1162.01, "text": "you it's better news to hear that the bot did it correctly and did not do something", "lang": "en"}
+{"start": 1162.01, "end": 1168.83, "text": "rather than optimistically and forcefully double posted or overwrote or deleted or put a bad value", "lang": "en"}
+{"start": 1168.83, "end": 1174.57, "text": "in like yeah so for me that's that's an even bigger success right now what we could do is i", "lang": "en"}
+{"start": 1174.57, "end": 1181.69, "text": "can call suso so he's doing them and say hey the next one that comes in don't touch it that'd be", "lang": "en"}
+{"start": 1181.69, "end": 1189.19, "text": "great and we can do that and then we can kind of see that it happens if that makes sense yes and i", "lang": "en"}
+{"start": 1189.19, "end": 1191.55, "text": "i would ask you to do that", "lang": "en"}
+{"start": 1193.29, "end": 1200.61, "text": "and then tell me who um for a control group right um tell him to skip the next one and give it make", "lang": "en"}
+{"start": 1200.61, "end": 1206.17, "text": "sure it's mine and then tell me who that is so i can monitor the bot okay", "lang": "en"}
+{"start": 1206.17, "end": 1223.46, "text": "okay", "lang": "en"}
+{"start": 1233.08, "end": 1244.92, "text": "okay", "lang": "en"}
+{"start": 1244.92, "end": 1252.14, "text": "all right so he'll call me when the next one comes in and then i guess i'll call you", "lang": "en"}
+{"start": 1252.14, "end": 1258.42, "text": "or he can text me you want to do that yeah either way yeah yeah just tell just tell me", "lang": "en"}
+{"start": 1258.42, "end": 1264.58, "text": "tell me who that customer is yeah yeah i'll tell you who the customer is when it comes in", "lang": "en"}
+{"start": 1264.58, "end": 1267.7, "text": "um and then i'll text you right away and then i'll call you when the next one comes in", "lang": "en"}
+{"start": 1267.7, "end": 1272.74, "text": "away and we can kind of track how long it took and all that good stuff now i will tell you there", "lang": "en"}
+{"start": 1272.74, "end": 1280.04, "text": "are a lot of uh deposits that don't deposit the same person will deposit twenty dollars at a time", "lang": "en"}
+{"start": 1280.04, "end": 1284.82, "text": "yeah and that's his number and it'll happen two or three times that day for instance i'm looking", "lang": "en"}
+{"start": 1284.82, "end": 1292.44, "text": "at christian rivera christian rivera um he did a dollar and he does another dollar and it's just", "lang": "en"}
+{"start": 1292.44, "end": 1302.22, "text": "like sure how do you determine a unique post carl's well because they're looking at it in the", "lang": "en"}
+{"start": 1302.22, "end": 1306.06, "text": "as the email comes in they'll verify the time and", "lang": "en"}
